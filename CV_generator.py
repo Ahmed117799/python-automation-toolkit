@@ -243,7 +243,7 @@ def build_cv(filename, variant="var"):
         r_sub.font.color.rgb = RGBColor(95, 100, 110)
       
         add_bullet(doc, "component ",
-                "explanition")
+                "explanation")
         
     def add_second_project():
         add_right_aligned_row(
@@ -295,7 +295,7 @@ def build_cv(filename, variant="var"):
     r_sub.font.color.rgb = RGBColor(95, 100, 110)
     
     add_bullet(doc, "role ",
-               "explanantion")
+               "explanation")
 
     # EDUCATION & CERTIFICATIONS
     add_section_heading(doc, "Education & Certifications")
@@ -329,7 +329,7 @@ def build_cv(filename, variant="var"):
     r_cw = p_cw.add_run("courses")
     r_cw.font.size = Pt(9.5)
     
-    add_bullet(doc, "Certificat: ", "place — details")
+    add_bullet(doc, "Certificate: ", "place — details")
     
     # Languages
     add_section_heading(doc, "Languages")
